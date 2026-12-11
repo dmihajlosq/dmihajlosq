@@ -12,6 +12,7 @@ Currently learning and building projects with:
 - HTML
 - CSS
 - Git & GitHub
+- -JavaScript
 - Marp
 ---
 
@@ -36,5 +37,4 @@ Learning web development and improving my coding skills every day.
 ---
 
 ## Contact
-GitHub: @dmihajlosq
 Mail: davidmihajloski@yahoo.com
